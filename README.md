@@ -12,8 +12,8 @@ Source (link), size, license. Data is not included in this repo.
 EDA → features → models → evaluation (baseline, validation strategy).
 
 ## Reproduce
-    python3 -m venv .venv
-    source .venv/bin/activate
+    conda create -n projektname python=3.12
+    conda activate projektname
     pip install -r requirements.txt
 
 ## Learnings & limitations
